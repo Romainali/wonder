@@ -28,3 +28,9 @@ Run `python3 editions.py` to check the file hashes and obtain the page links. In
 The Nepali-language reprint puts both propositions on the same printed page. In finding 5 the committee says the recorded testimony confirmed closeness. It also names aides and a friend as sources concerning the relationship and says the parents confirmed contact. In finding 6 the committee says Devyani treated the subject as personal and declined to elaborate. These are different speakers' propositions in the findings. Their juxtaposition was present in the Nepali publication before the later English interview article. The distinction matters when judging claims about motive. [Parajuli, p. 201, points 5–6](https://www.martinchautari.org.np/storage/files/sinhas-vol7-no1-rama-parajuli.pdf#page=27)
 
 Run `python3 editions.py` and open the link marked printed p. 201. In the final two lines of point 5 locate घनिष्टता रहेको तथ्य पुष्टि. At the beginning of point 6 locate आफ्नो व्यक्तिगत विषय. Compare `python3 attribution.py phone` for the English texts.
+
+## Finding the June 6 broadcast
+
+A public filing hosted by India's securities regulator identifies NDTV as a producer of STAR News programming under an agreement dated February 21, 1997 that ended March 31, 2003. June 6, 2001 falls within that interval. The production archive and the broadcaster's transmission logs are two places to look for the Neer Shah interview, including under the spelling Nir Shah. Present custody and survival of that particular recording remain unknown. Run `python3 editions.py` for the verified page. [Filing, PDF p. 23](https://www.sebi.gov.in/takeover/ndtvlof.pdf#page=23)
+
+AP Archive separately catalogs footage of Rajiv Shahi's June 7 press conference as *Eyewitness account of killings + file*. Its title and credited publisher are verifiable via YouTube's public oEmbed metadata. [AP Archive catalog entry](https://www.youtube.com/watch?v=2BuI34SQZak)

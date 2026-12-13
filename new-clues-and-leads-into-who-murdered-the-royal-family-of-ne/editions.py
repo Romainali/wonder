@@ -3,6 +3,9 @@ import hashlib
 import subprocess
 
 editions = [
+    ("https://www.sebi.gov.in/takeover/ndtvlof.pdf",
+     "dc0792d41dd804ef6c854a1ea9c15ecac00f1b2f2e9b6290f660c3abdba09e68",
+     [(23,"NDTV and STAR News production agreement dates and programme provenance")]),
     ("https://archivenepal.s3.amazonaws.com/digitalhimalaya/collections/journals/mulyankan/pdf/Mulyankan_18_88.pdf",
      "679bcf98981ec4f577a9d8a8c9428183ca615d1cea1fe2434a3ad993fa040905",
      [(3,"issue contents and date"), (12,"article opening"), (14,"byline and source credit at bottom right")]),

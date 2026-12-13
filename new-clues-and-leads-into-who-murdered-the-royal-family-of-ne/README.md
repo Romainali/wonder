@@ -20,4 +20,11 @@ Run `python3 attribution.py phone` to compare the 2024 introduction and translat
 
 *Mulyankan*, Asar 2058, issue 88, pp. 12–14, runs Shyam Shrestha's reconstruction. The credit at the lower right of p. 14 explicitly traces it to eyewitness statements included in the high-level committee report. Count it as a contemporary reader of those statements. Rama Parajuli's journal article prints a Nepali text of the findings on pp. 199–207. Footnote 2 identifies it as the text submitted to the king. Its last page ends at finding 23. Readers looking for an individual speaker's original deposition need a different record. [Mulyankan, p. 14](https://archivenepal.s3.amazonaws.com/digitalhimalaya/collections/journals/mulyankan/pdf/Mulyankan_18_88.pdf#page=14) · [Parajuli, p. 199](https://www.martinchautari.org.np/storage/files/sinhas-vol7-no1-rama-parajuli.pdf#page=25)
 
-Run `python3 editions.py` to check the file hashes and obtain five page links. Inspect the print credits and headings visually. The hashes establish which files we examined. The sourcing conclusions come from reading the pages.
+Run `python3 editions.py` to check the file hashes and obtain the page links. Inspect the print credits and headings visually. The hashes establish which files we examined. The sourcing conclusions come from reading the pages.
+
+
+## What the committee said about the phone testimony
+
+The Nepali-language reprint puts both propositions on the same printed page. In finding 5 the committee says the recorded testimony confirmed closeness. It also names aides and a friend as sources concerning the relationship and says the parents confirmed contact. In finding 6 the committee says Devyani treated the subject as personal and declined to elaborate. These are different speakers' propositions in the findings. Their juxtaposition was present in the Nepali publication before the later English interview article. The distinction matters when judging claims about motive. [Parajuli, p. 201, points 5–6](https://www.martinchautari.org.np/storage/files/sinhas-vol7-no1-rama-parajuli.pdf#page=27)
+
+Run `python3 editions.py` and open the link marked printed p. 201. In the final two lines of point 5 locate घनिष्टता रहेको तथ्य पुष्टि. At the beginning of point 6 locate आफ्नो व्यक्तिगत विषय. Compare `python3 attribution.py phone` for the English texts.

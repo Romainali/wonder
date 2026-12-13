@@ -8,7 +8,8 @@ editions = [
      [(3,"issue contents and date"), (12,"article opening"), (14,"byline and source credit at bottom right")]),
     ("https://www.martinchautari.org.np/storage/files/sinhas-vol7-no1-rama-parajuli.pdf",
      "3b167cca0eaae09c6a46e018ae7894a8c10b7ca324ac2f0e560a990ce328707d",
-     [(25,"printed p. 199, footnote 2 and first finding"), (33,"printed p. 207, final numbered finding")]),
+     [(25,"printed p. 199, footnote 2 and first finding"), (27,"printed p. 201, end of finding 5 and beginning of finding 6"),
+      (33,"printed p. 207, final numbered finding")]),
 ]
 for url, expected, pages in editions:
     pdf = subprocess.check_output(["curl", "-fsSL", "--max-time", "90", url])
